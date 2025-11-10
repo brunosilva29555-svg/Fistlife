@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Emagreça de forma natural com o FitLife Program. Método testado para homens e mulheres de 25-50 anos, com resultados duradouros e suporte empático.">
+    <title>FitLife Program - Emagreça de Forma Natural</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            width: 150px;
+            margin-right: 10px;
+        }
+        .slogan {
+            font-style: italic;
+            color: #4caf50;
+            font-size: 14px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff9800;
+        }
+        .hero {
+            background: linear-gradient(to right, #e8f5e8, #fff3e0);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .hero img {
+            width: 100%;
+            max-width: 600px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+        .hero h1 {
+            font-size: 2.5em;
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+        .hero .subheadline {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 30px;
+        }
+        .benefits, .testimonials, .method, .guarantee, .cta-final {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .benefits {
+            background-color: #fff;
+        }
+        .benefits h2 {
+            text-align: center;
+            color: #2e7d32;
+        }
+        .benefits ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .benefits li {
+            background-color: #f0f8ff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #4caf50;
+        }
+        .testimonials {
+            background-color: #f0f8ff;
+        }
+        .testimonials h2 {
+            text-align: center;
+            color: #2e7d32;
+        }
+        .testimonial {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .testimonial img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-right: 20px;
+        }
+        .testimonial p {
+            font-style: italic;
+        }
+        .testimonial cite {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #ff9800;
+        }
+        .method {
+            background-color: #fff;
+        }
+        .method h2 {
+            text-align: center;
+            color: #2e7d32;
+        }
+        .method ol {
+            list-style: none;
+            counter-reset: step-counter;
+            padding: 0;
+        }
+        .method li {
+            counter-increment: step-counter;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .method li::before {
+            content: counter(step-counter);
+            background-color: #4caf50;
+            color: #fff;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+        .method img {
+            width: 200px;
+            margin-left: 20px;
+            border-radius: 8px;
+        }
+        .method iframe {
+            width: 100%;
+            max-width: 560px;
+            height: 315px;
+            margin: 20px auto;
+            display: block;
+        }
+        .guarantee {
+            background-color: #e8f5e8;
+            text-align: center;
+        }
+        .guarantee h2 {
+            color: #2e7d32;
+        }
+        .guarantee img {
+            width: 150px;
+            margin: 20px 0;
+        }
+        .cta-final {
+            background-color: #ffcc80;
+            text-align: center;
+        }
+        .cta-final h2 {
+            color: #e65100;
+            font-size: 2em;
+        }
+        .cta-final p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background-color: #ff9800;
+            color: #fff;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #e68900;
+        }
+        .cta-final .btn {
+            font-size: 24px;
+            padding: 20px 40px;
+            margin-bottom: 20px;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        footer ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0;
+        }
+        footer li {
+            display: inline;
+            margin: 0 15px;
+        }
+        footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        /* Responsividade */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 10px;
+            }
+            .hero h1 {
+                font-size: 2em;
+            }
+            .benefits ul {
+                grid-template-columns: 1fr;
+            }
+            .testimonial {
+                flex-direction: column;
+                text-align: center;
+            }
+            .method li {
+                flex-direction: column;
+                text-align: center;
+            }
+            .method img {
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 1. Cabeçalho (Header) -->
+    <header>
+        <div class="logo">
+            <img src="https://via.placeholder.com/150x50/4caf50/fff?text=FitLife+Logo" alt="FitLife Logo"> <!-- Substitua por seu logotipo real -->
+            <p class="slogan">Transforme seu corpo, mude sua vida</p>
+        </div>
+        <nav>
+            <a href="#hero">Início</a>
+            <a href="#benefits">Benefícios</a>
+            <a href="#testimonials">Depoimentos</a>
+            <a href="#method">Como Funciona</a>
+        </nav>
+        <a href="#cta-final" class="btn">Quero Começar Agora!</a>
+    </header>
+
+    <!-- 2. Seção Principal (Hero Section) -->
+    <section id="hero" class="hero">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Antes e Depois"> <!-- Imagem de antes/depois realista -->
+        <h1>Emagreça de forma natural e definitiva sem passar fome!</h1>
+        <p class="subheadline">Descubra o método testado que já ajudou mais de 10.000 pessoas a atingirem o peso dos sonhos. Sem dietas malucas, sem academia obrigatória — apenas resultados reais e duradouros.</p>
+        <a href="#method" class="btn">Acessar o Programa Agora</a>
+    </section>
+
+    <!-- 3. Benefícios -->
+    <section id="benefits" class="benefits">
+        <h2>Por que o FitLife Program funciona para você?</h2>
+        <p>Entendemos suas lutas — você já tentou de tudo e quer algo que realmente funcione. Aqui estão os benefícios que fazem a diferença:</p>
+        <ul>
+            <li><strong>Plano alimentar personalizado:</strong> Receba refeições deliciosas adaptadas ao seu gosto e rotina, sem restrições extremas.</li>
+            <li><strong>Suporte diário:</strong> Acompanhe com coaches empáticos via app, prontos para motivar e ajustar conforme necessário.</li>
+            <li><strong>Resultados em poucas semanas:</strong> Veja mudanças visíveis em 14 dias, com foco em saúde sustentável.</li>
+            <li><strong>Método seguro e científico:</strong> Baseado em nutrição comprovada, sem riscos à saúde.</li>
+            <li><strong>Ebook de receitas práticas:</strong> Mais de 100 ideias fáceis para manter o emagrecimento divertido.</li>
+            <li><strong>Acompanhamento vitalício:</strong> Suporte contínuo para evitar o efeito sanfona.</li>
+        </ul>
+    </section>
+
+    <!-- 4. Depoimentos Reais -->
+    <section id="testimonials" class="testimonials">
+        <h2>O que nossos alunos dizem</h2>
+        <div class="testimonial">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Maria Silva">
+            <div>
+                <p>"Depois de anos tentando, finalmente emagreci 12kg sem sofrimento. O suporte diário me fez acreditar que era possível!"</p>
+                <cite>- Maria Silva, 42 anos, perdeu 12kg em 2 meses</cite>
+            </div>
+        </div>
+        <div class="testimonial">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="João Pereira">
+            <div>
+                <p>"Prático e eficaz. Mantive os resultados por 1 ano. Recomendo a todos que lutam como eu!"</p>
+                <cite>- João Pereira, 35 anos, perdeu 8kg em 1 mês</cite>
+            </div>
+        </div>
+        <div class="testimonial">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Ana Costa">
+            <div>
+                <p>"Senti-me acolhida o tempo todo. O programa mudou minha relação com a comida."</p>
+                <cite>- Ana Costa, 28 anos, perdeu 10kg em 3 meses</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Explicação do Método/Produto -->
+    <section id="method" class="method">
+        <h2>Como o FitLife Program transforma sua vida em 4 passos simples</h2>
+        <p>Nosso método é baseado em ciência e empatia — projetado para quem já tentou e falhou. Veja como funciona:</p>
+        <ol>
+            <li><strong>Avaliação inicial:</strong> Responda um questionário rápido para personalizar seu plano. <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Questionário"></li>
+            <li><strong>Plano alimentar e exercícios leves:</strong> Receba refeições balanceadas e dicas de atividade diária. <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Refeições"></li>
+            <li><strong>Acompanhamento semanal:</strong> Check-ins com coaches para ajustes e motivação. <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Acompanhamento"></li>
+            <li><strong>Manutenção sustentável:</strong> Ferramentas para manter os resultados a longo prazo. <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Manutenção"></li>
+        </ol>
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe> <!-- Substitua pelo seu vídeo real -->
+    </section>
+
+    <!-- 6. Garantia e Prova Social -->
+    <section class="guarantee">
+        <h2>Sua satisfação é nossa prioridade</h2>
+        <img src="https://via.placeholder.com/150x150/4caf50/fff?text=Garantia+7+Dias" alt="Selo de Garantia">
+        <p><strong>Garantia de satisfação:</strong> Se não estiver satisfeito em 7 dias, devolvemos 100% do seu dinheiro. Sem perguntas!</p>
+        <p>Mais de 10.000 alunos satisfeitos, com taxa de retenção de 95%. Prêmio "Melhor Programa de Emagrecimento 2023" pela Associação de Nutrição Brasileira.</p>
+    </section>
+
+    <!-- 7. Chamada Final (Call to Action) -->
+    <section class="cta-final">
+        <h2>Não espere mais — transforme sua vida hoje!</h2>
+        <p>As vagas são limitadas e essa promoção especial termina hoje! Junte-se a milhares que já conquistaram o corpo dos sonhos.</p>
+        <a href= https://pay.kiwify.com.br/tK9F2ss class="btn">Quero Mudar Meu Corpo Agora!</a> <!-- Substitua pelo link real de compra -->
+        <p>Preço promocional: R$ 97 (em vez de R$ 197) — Acesso imediato!</p>
+    </section>
+
+    <!-- 8. Rodapé (Footer) -->
+    <footer>
+        <p>&copy; 2023 FitLife Program. Todos os direitos reservados.</p>
+        <ul>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">Contato</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
